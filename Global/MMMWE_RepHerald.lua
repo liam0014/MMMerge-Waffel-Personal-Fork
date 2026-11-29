@@ -74,6 +74,14 @@ local function mapHouse()
         end
     end
 
+    -- Free Haven exception: Viktor's Hall
+    if Map.MapStatsIndex == 144 then
+        if (occupancy[273] or 0) < 5 then
+            return 273
+        end
+        return nil
+    end
+
     for i, v in Game.HousesExtra do
         if v.Map == Map.MapStatsIndex
             and (occupancy[i] or 0) < 6 then
