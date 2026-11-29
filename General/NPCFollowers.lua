@@ -624,7 +624,18 @@ local function NPCWillSpeak(npc)
 		return
 	end
 
+	-- MMMWE (28.11.26): turned down a plea this visit; the reputation the plea cost must not win
+	-- him over on the spot (MMMWE_Diplomacy.lua)
+	if NPCExtra.BTBRefused then
+		return false, "Rep"
+	end
+
 	if NPCExtra.ThreatSuccess then
+		return true
+	end
+
+	-- MMMWE (28.11.26): begged, threatened or bribed into talking this visit (MMMWE_Diplomacy.lua)
+	if NPCExtra.BTBVisit then
 		return true
 	end
 
@@ -641,9 +652,13 @@ local function NPCWillSpeak(npc)
 	local cFame	= NPCFollowers.GetPartyFame()
 	NPCExtra.Alignment = NPCExtra.Alignment or (math.random(1,2) == 1 and "G" or "E")
 
-	-- a good follower won't join a party of bad repute, an evil one a party of good repute
-	if (NPCExtra.Alignment == "G" and rep_rank > 0 + rep_rank_shift)
-			or (NPCExtra.Alignment == "E" and rep_rank < -1) then
+	-- (29.11.26) a good follower won't join a Dark party (Alignment, Reputation.lua's two tracks)
+	-- nor one of bad Standing, an evil one won't join a Light party; a Master diplomat talks the
+	-- other side's round
+	local align = MF.RepAlignmentRank and MF.RepAlignmentRank() or 0
+	if MF.DiplomacyMastery and MF.DiplomacyMastery() >= 3 then align = 0 end
+	if (NPCExtra.Alignment == "G" and (align > 0 or rep_rank > 1 + rep_rank_shift))
+			or (NPCExtra.Alignment == "E" and align < -1) then
 		return false, "Rep"
 	end
 
