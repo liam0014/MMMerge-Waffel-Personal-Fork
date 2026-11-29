@@ -1,0 +1,25 @@
+-- MMMWE custom class build (MMMWE_CustomClasses.lua). Caps: N, E, M, G.
+-- Steps: base, first promotion, neutral, light, dark. Stats: 1 Intellect, 2 Personality, 3 both.
+-- Spells: spell numbers 1..99 (11 per school from Fire to Dark).
+return {
+	Kit = "Archer",
+	StartSkills = {"Bow", "Water"},
+	Items = {[109] = 1, [117] = 1, [122] = 1, [127] = 1, [132] = 1, [223] = 1, [26] = 1, [422] = 1, [423] = 1, [424] = 1, [425] = 1, [56] = 1, [85] = 1},
+	Steps = {
+		{Name = "Marksman", HP = 5, SP = 5, Stats = 3,
+			Skills = {Dagger = "M", Bow = "G", Leather = "G", Water = "M", Merchant = "M", Bodybuilding = "E", Meditation = "M", Regeneration = "N", Dodging = "E", Learning = "G"},
+			Spells = {23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33}},
+		{Name = "Veteran Marksman", HP = 6, SP = 6, Stats = 3,
+			Skills = {Dagger = "G", Bow = "G", Blaster = "N", Leather = "G", Water = "G", Merchant = "M", Bodybuilding = "G", Meditation = "M", Regeneration = "M", Dodging = "G", Learning = "G"},
+			Spells = {23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33}},
+		{Name = "Master Marksman", HP = 7, SP = 7, Stats = 3,
+			Skills = {Dagger = "G", Bow = "G", Blaster = "G", Leather = "G", Water = "G", Merchant = "M", Bodybuilding = "G", Meditation = "M", Regeneration = "G", Dodging = "G", Learning = "G"},
+			Spells = {23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33}},
+		{Name = "Light Marksman", HP = 7, SP = 7, Stats = 3,
+			Skills = {Dagger = "G", Bow = "G", Blaster = "G", Leather = "G", Water = "G", Merchant = "M", Bodybuilding = "G", Meditation = "M", Regeneration = "G", Dodging = "G", Learning = "G"},
+			Spells = {23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33}},
+		{Name = "Dark Marksman", HP = 7, SP = 7, Stats = 3,
+			Skills = {Dagger = "G", Bow = "G", Blaster = "G", Leather = "G", Water = "G", Merchant = "M", Bodybuilding = "G", Meditation = "M", Regeneration = "G", Dodging = "G", Learning = "G"},
+			Spells = {23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33}},
+	},
+}

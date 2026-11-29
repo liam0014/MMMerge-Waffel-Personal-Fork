@@ -1,0 +1,25 @@
+-- MMMWE custom class build (MMMWE_CustomClasses.lua). Caps: N, E, M, G.
+-- Steps: base, first promotion, neutral, light, dark. Stats: 1 Intellect, 2 Personality, 3 both.
+-- Spells: spell numbers 1..99 (11 per school from Fire to Dark).
+return {
+	Kit = "Knight",
+	StartSkills = {"Plate", "Learning"},
+	Items = {[114] = 1, [122] = 1, [222] = 5, [224] = 5, [36] = 1, [56] = 1, [61] = 1},
+	Steps = {
+		{Name = "Warlord", HP = 5, SP = 0, Stats = 2,
+			Skills = {Axe = "M", Bow = "E", Plate = "M", Bodybuilding = "M", Perception = "G", Regeneration = "M", DisarmTraps = "G", Dodging = "M", Armsmaster = "G", Stealing = "M", Learning = "G", DualWield = "G"},
+			Spells = {}},
+		{Name = "Veteran Warlord", HP = 6, SP = 0, Stats = 2,
+			Skills = {Axe = "M", Bow = "G", Blaster = "G", Plate = "M", Bodybuilding = "M", Perception = "G", Regeneration = "G", DisarmTraps = "G", Dodging = "G", Armsmaster = "G", Stealing = "G", Learning = "G", DualWield = "G"},
+			Spells = {}},
+		{Name = "Champion Warlord", HP = 7, SP = 0, Stats = 2,
+			Skills = {Axe = "M", Bow = "G", Blaster = "G", Plate = "M", Bodybuilding = "M", Perception = "G", Regeneration = "G", DisarmTraps = "G", Dodging = "G", Armsmaster = "G", Stealing = "G", Learning = "G", DualWield = "G"},
+			Spells = {}},
+		{Name = "Light Warlord", HP = 7, SP = 0, Stats = 2,
+			Skills = {Axe = "M", Bow = "G", Blaster = "G", Plate = "M", Bodybuilding = "M", Perception = "G", Regeneration = "G", DisarmTraps = "G", Dodging = "G", Armsmaster = "G", Stealing = "G", Learning = "G", DualWield = "G"},
+			Spells = {}},
+		{Name = "Dark Warlord", HP = 7, SP = 0, Stats = 2,
+			Skills = {Axe = "M", Bow = "G", Blaster = "G", Plate = "M", Bodybuilding = "M", Perception = "G", Regeneration = "G", DisarmTraps = "G", Dodging = "G", Armsmaster = "G", Stealing = "G", Learning = "G", DualWield = "G"},
+			Spells = {}},
+	},
+}

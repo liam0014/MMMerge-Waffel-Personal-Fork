@@ -1,0 +1,25 @@
+-- MMMWE custom class build (MMMWE_CustomClasses.lua). Caps: N, E, M, G.
+-- Steps: base, first promotion, neutral, light, dark. Stats: 1 Intellect, 2 Personality, 3 both.
+-- Spells: spell numbers 1..99 (11 per school from Fire to Dark).
+return {
+	Kit = "Technician",
+	StartSkills = {"Blaster", "Repair"},
+	Items = {[222] = 3, [84] = 1, [866] = 1, [968] = 1},
+	Steps = {
+		{Name = "Technomancer", HP = 5, SP = 0, Stats = 2,
+			Skills = {Blaster = "G", Leather = "G", IdentifyItem = "G", Repair = "G", Bodybuilding = "M", Regeneration = "G", Dodging = "G", IdentifyMonster = "G", Alchemy = "G", Learning = "M", Enchanting = "G"},
+			Spells = {}},
+		{Name = "Combat Engineer", HP = 6, SP = 0, Stats = 2,
+			Skills = {Blaster = "G", Leather = "G", IdentifyItem = "G", Repair = "G", Bodybuilding = "G", Regeneration = "G", Dodging = "G", IdentifyMonster = "G", Alchemy = "G", Learning = "M", Enchanting = "G"},
+			Spells = {}},
+		{Name = "Master Engineer", HP = 7, SP = 0, Stats = 2,
+			Skills = {Blaster = "G", Leather = "G", IdentifyItem = "G", Repair = "G", Bodybuilding = "G", Regeneration = "G", Dodging = "G", IdentifyMonster = "G", Alchemy = "G", Learning = "M", Enchanting = "G"},
+			Spells = {}},
+		{Name = "Ancient Researcher", HP = 7, SP = 0, Stats = 2,
+			Skills = {Blaster = "G", Leather = "G", IdentifyItem = "G", Repair = "G", Bodybuilding = "G", Regeneration = "G", Dodging = "G", IdentifyMonster = "G", Alchemy = "G", Learning = "M", Enchanting = "G"},
+			Spells = {}},
+		{Name = "Scientist", HP = 7, SP = 0, Stats = 2,
+			Skills = {Blaster = "G", Leather = "G", IdentifyItem = "G", Repair = "G", Bodybuilding = "G", Regeneration = "G", Dodging = "G", IdentifyMonster = "G", Alchemy = "G", Learning = "M", Enchanting = "G"},
+			Spells = {}},
+	},
+}
